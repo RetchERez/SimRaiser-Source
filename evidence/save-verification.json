@@ -1,0 +1,32 @@
+{
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "status": "complete",
+  "emulator_runs": 32,
+  "main_checks": {
+    "passed": 20,
+    "total": 20
+  },
+  "oracle_checks": {
+    "passed": 7,
+    "total": 7
+  },
+  "remaining_failures": [],
+  "method": "Fresh Mesen headless diagnostics, native Save/Continue; assisted seed lineage and disclosed isolation/resource fixtures. Not a human campaign playthrough.",
+  "quickstart": {
+    "native_save": "playtest\\final_save_v1_quickstart_write\\sram.bin",
+    "reentered_state": "playtest\\final_save_v1_quickstart_entry\\state.mst",
+    "sram_sha256": "c050951cae95a84be2114a72e4e97332acff73e0e3fa83cb9e7bb76fb503d7ae",
+    "state_sha256": "ca7ae31216eed369140262364baca3eca1801225ddce7cad53c8152f36fdbcce"
+  },
+  "hashes": {
+    "playtest\\final_save_v1_report.json": "09fffa4b408779d90c47a7cac1d01dc34844753a162bad9e347580465d9a42b3",
+    "playtest\\final_save_v1_payload_oracle.json": "4304aebcd44149651467684b94ac89f32ee47ad416acca82984559e55fb3cba9",
+    "tools\\rebuild_save_checks.py": "f82a2c14a5f9b3b513df51cdf3aa6857418b51a5c52523f1f2089c12107da850",
+    "tools\\rebuild_save_observe.lua": "b0d03ef9a4aba5ebca51c397426d981df46c2507e6a659edcb39c02c64304597",
+    "tools\\rebuild_save_payload_oracle.py": "c314cc93035a8c8d19a257b46100e341d561b862136e2dcca63e983f291335d2",
+    "playtest\\final_save_v1_quickstart_write\\sram.bin": "c050951cae95a84be2114a72e4e97332acff73e0e3fa83cb9e7bb76fb503d7ae",
+    "playtest\\final_save_v1_quickstart_entry\\state.mst": "ca7ae31216eed369140262364baca3eca1801225ddce7cad53c8152f36fdbcce"
+  },
+  "command": "python tools/rebuild_save_checks.py --rom candidate_v10recovered/simraiser_v10recovered.sfc --state playtest/rebuild_seed_native_free/state.mst --sram playtest/rebuild_seed_native_free/sram.bin --prefix final_save_v1 --phase all",
+  "oracle_command": "python tools/rebuild_save_payload_oracle.py --prefix final_save_v1"
+}

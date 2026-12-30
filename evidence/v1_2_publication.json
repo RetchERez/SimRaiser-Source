@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "verified_at_utc": "2026-12-05T04:04:07.923227+00:00",
+  "release_url": "https://github.com/RetchERez/SimRaiser-Patch/releases/tag/v1.2",
+  "published_at": "2026-12-05T04:03:38Z",
+  "latest_tag": "v1.2",
+  "private_source": {
+    "defaultBranchRef": {
+      "name": "codex/v1_2-release"
+    },
+    "url": "https://github.com/RetchERez/SimRaiser",
+    "visibility": "PRIVATE"
+  },
+  "public_patch": {
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "url": "https://github.com/RetchERez/SimRaiser-Patch",
+    "visibility": "PUBLIC"
+  },
+  "source_commit": "6092188eae7fb58633b724d20c39f62700d71572",
+  "assets_anonymous_HTTP200_exact_SHA256": {
+    "BUG_REPORT.txt": {
+      "http_status": 200,
+      "sha256": "f52a687d8b5c31705650d11e4adbcc7b4ba81f27d548ef6db9035445408d4a74",
+      "bytes": 1950,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/BUG_REPORT.txt"
+    },
+    "retrogametalk_bbcode.txt": {
+      "http_status": 200,
+      "sha256": "093f11e5897129b7a2ffb9bb51a8ec52cb13167bd7b4ce567aab64598dae5fa1",
+      "bytes": 7074,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/retrogametalk_bbcode.txt"
+    },
+    "romhacking_net_bbcode.txt": {
+      "http_status": 200,
+      "sha256": "793f311e60c30a4d2c9bba79e8ef7739069ddadc71567901bc235afa38b6da1d",
+      "bytes": 5835,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/romhacking_net_bbcode.txt"
+    },
+    "SHA256SUMS.txt": {
+      "http_status": 200,
+      "sha256": "c4fb07c1b6b584e7a691f5de945414b8d2e5230f7c32abdd55838d832e7c417d",
+      "bytes": 631,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/SHA256SUMS.txt"
+    },
+    "simraiser_v1_2_building_10s.gif": {
+      "http_status": 200,
+      "sha256": "7a64ec30674a50d4f1ea73e5e191a18e4ac49c1fef0ea042625982acfce67103",
+      "bytes": 109484,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/simraiser_v1_2_building_10s.gif"
+    },
+    "simraiser_v1_2_media.zip": {
+      "http_status": 200,
+      "sha256": "6d54bc379d0e270c983f6857a6dca755b6822a3d9b9ed7b76d87c8374612d750",
+      "bytes": 227256,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/simraiser_v1_2_media.zip"
+    },
+    "simraiser_v1_2_release.zip": {
+      "http_status": 200,
+      "sha256": "36142bf826ab481b62da55f78880edbafb4899976131db0d1e024e1edf5d0ab8",
+      "bytes": 16076,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/simraiser_v1_2_release.zip"
+    },
+    "TESTING.txt": {
+      "http_status": 200,
+      "sha256": "3b911f1bced4ff9325cc27658363fbc1ec737d9e802684cdcafe200c8b3f7f46",
+      "bytes": 7698,
+      "url": "https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/TESTING.txt"
+    }
+  },
+  "downloaded_package_validation": {
+    "passed": true,
+    "assets": {
+      "simraiser_v1_2_release.zip": {
+        "sha256": "36142bf826ab481b62da55f78880edbafb4899976131db0d1e024e1edf5d0ab8",
+        "bytes": 16076
+      },
+      "simraiser_v1_2_media.zip": {
+        "sha256": "6d54bc379d0e270c983f6857a6dca755b6822a3d9b9ed7b76d87c8374612d750",
+        "bytes": 227256
+      },
+      "romhacking_net_bbcode.txt": {
+        "sha256": "793f311e60c30a4d2c9bba79e8ef7739069ddadc71567901bc235afa38b6da1d",
+        "bytes": 5835
+      },
+      "retrogametalk_bbcode.txt": {
+        "sha256": "093f11e5897129b7a2ffb9bb51a8ec52cb13167bd7b4ce567aab64598dae5fa1",
+        "bytes": 7074
+      },
+      "TESTING.txt": {
+        "sha256": "3b911f1bced4ff9325cc27658363fbc1ec737d9e802684cdcafe200c8b3f7f46",
+        "bytes": 7698
+      },
+      "BUG_REPORT.txt": {
+        "sha256": "f52a687d8b5c31705650d11e4adbcc7b4ba81f27d548ef6db9035445408d4a74",
+        "bytes": 1950
+      },
+      "SHA256SUMS.txt": {
+        "sha256": "c4fb07c1b6b584e7a691f5de945414b8d2e5230f7c32abdd55838d832e7c417d",
+        "bytes": 631
+      },
+      "simraiser_v1_2_building_10s.gif": {
+        "sha256": "7a64ec30674a50d4f1ea73e5e191a18e4ac49c1fef0ea042625982acfce67103",
+        "bytes": 109484
+      }
+    },
+    "patch_roundtrip_exact": true,
+    "patch_zip_only_IPS_README": true,
+    "media_native": true,
+    "gif_duration_ms": 10000
+  }
+}

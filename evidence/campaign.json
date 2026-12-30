@@ -1,0 +1,432 @@
+{
+  "status": "passed",
+  "passed": true,
+  "accepted_cases": 2833,
+  "expected_cases": 2833,
+  "boundary_cases": 2777,
+  "focused_cases": 56,
+  "inputs": {
+    "rom": {
+      "path": "candidate_v10recovered\\simraiser_v10recovered.sfc",
+      "sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9"
+    },
+    "state": {
+      "path": "playtest\\rebuild_seed_native_free\\state.mst",
+      "sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633"
+    },
+    "sram": {
+      "path": "playtest\\rebuild_seed_native_free\\sram.bin",
+      "sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9"
+    }
+  },
+  "state_disclosure": "Fresh seed: controller New Game; assisted ActI HP cheat and position teleport, then actual native CLEAR, town entry and dialogues. No CPU, flags or SIM WRAM edits in chosen lineage.",
+  "fixture_limitations": [
+    "Synthetic CPU/WRAM fixtures execute native and patched routine boundaries; they do not establish natural six-town progression or campaign completion.",
+    "Town tests seed records, growth credits, technology, roads and terrain. Lair dispatch is intercepted before story/reward effects.",
+    "Story tests bypass selected modal UI/audio waits. They do not prove interactive cancellation, complete boss fights or save/load continuity.",
+    "Focused tests seed CPU, combat and preview resource/cache state. Retention fixtures use forced blank and do not measure VBlank timing.",
+    "All evidence is generated in fresh per-suite runtime folders with copied SRAM. No previous pass reports or aliased historical states are accepted."
+  ],
+  "restoration_provenance": {
+    "operation": "recovery/operations/02154.ps1",
+    "timestamp": "2026-10-08T01:31:14.673Z",
+    "file": "tools/ctest_angel_wrapper.lua",
+    "before": "for _,ps in ipairs({4,0x35})",
+    "after": "for _,ps in ipairs({4,0x25})",
+    "reason": "Restores historical accepted M8/X16 native ABI fixture. No product code or assertions changed.",
+    "superseded_run": "playtest/rebuild_checks_20261203_angel_wrapper",
+    "superseded_result": "Incomplete after1/22; historical source restoration omitted in replay. This failed run remains preserved."
+  },
+  "source_reports": [
+    "playtest/rebuild_checks_20261203_report.json",
+    "playtest/final_focused_fixed_report.json"
+  ],
+  "runs": [
+    {
+      "name": "town_admission",
+      "script": "tools/campaign_admission.lua",
+      "script_sha256": "1fbc9fc4c5914c1fc3327d5abdc6011fbc6a5cff74e63fdc583ff770b828d3c0",
+      "expected_cases": 60,
+      "output": "playtest\\rebuild_checks_20261203_town_admission",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=60\ncompleted=60\nfailures=0\nframes=425\n",
+      "summary": {
+        "cases": "60",
+        "completed": "60",
+        "failures": "0",
+        "frames": "425"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "1fbc9fc4c5914c1fc3327d5abdc6011fbc6a5cff74e63fdc583ff770b828d3c0",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 4.253
+    },
+    {
+      "name": "town_admission_boundaries",
+      "script": "tools/ctest_town_admission_boundaries.lua",
+      "script_sha256": "d5afbfb445a1f828c1244014243c251952aa85e62b55e8a63abacbbf11146732",
+      "expected_cases": 324,
+      "output": "playtest\\rebuild_checks_20261203_town_admission_boundaries",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=324\ncompleted=324\nfailures=0\nframes=2283\n",
+      "summary": {
+        "cases": "324",
+        "completed": "324",
+        "failures": "0",
+        "frames": "2283"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "d5afbfb445a1f828c1244014243c251952aa85e62b55e8a63abacbbf11146732",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 12.374
+    },
+    {
+      "name": "town_growth_capacity",
+      "script": "tools/ctest_town_growth_capacity.lua",
+      "script_sha256": "b8c1593fce3fdb4a5c435f2500e215c1db7230a8019bfd00158d4f9d591adc7c",
+      "expected_cases": 540,
+      "output": "playtest\\rebuild_checks_20261203_town_growth_capacity",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=540\ncompleted=540\nfailures=0\nframes=3627\n",
+      "summary": {
+        "cases": "540",
+        "completed": "540",
+        "failures": "0",
+        "frames": "3627"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b8c1593fce3fdb4a5c435f2500e215c1db7230a8019bfd00158d4f9d591adc7c",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 18.428
+    },
+    {
+      "name": "town_road_metadata",
+      "script": "tools/campaign_road_metadata.lua",
+      "script_sha256": "1e2cf6866dfd0a1e6bfb561c25efe2b3a4fac61706c82d83bcb7c669a4e9d741",
+      "expected_cases": 768,
+      "output": "playtest\\rebuild_checks_20261203_town_road_metadata",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=768\ncompleted=768\nfailures=0\nframes=5670\n",
+      "summary": {
+        "cases": "768",
+        "completed": "768",
+        "failures": "0",
+        "frames": "5670"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "1e2cf6866dfd0a1e6bfb561c25efe2b3a4fac61706c82d83bcb7c669a4e9d741",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 43.554
+    },
+    {
+      "name": "town_bridges",
+      "script": "tools/ctest_town_bridges.lua",
+      "script_sha256": "f7f6b7d396c08f9d9ab170c15cae1f19233a0bde90b47a01ae93aca0bc030101",
+      "expected_cases": 108,
+      "output": "playtest\\rebuild_checks_20261203_town_bridges",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=108\ncompleted=108\nfailures=0\nframes=662\n",
+      "summary": {
+        "cases": "108",
+        "completed": "108",
+        "failures": "0",
+        "frames": "662"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "f7f6b7d396c08f9d9ab170c15cae1f19233a0bde90b47a01ae93aca0bc030101",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 8.184
+    },
+    {
+      "name": "town_lair_graph",
+      "script": "tools/ctest_town_lair_graph.lua",
+      "script_sha256": "40a8602455afbb4d5327820dd16571fe7488bdf5f650f00ef496981973477640",
+      "expected_cases": 120,
+      "output": "playtest\\rebuild_checks_20261203_town_lair_graph",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=120\ncompleted=120\nfailures=0\nframes=921\n",
+      "summary": {
+        "cases": "120",
+        "completed": "120",
+        "failures": "0",
+        "frames": "921"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "40a8602455afbb4d5327820dd16571fe7488bdf5f650f00ef496981973477640",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 9.863
+    },
+    {
+      "name": "story_producers",
+      "script": "tools/campaign_audit_probe.lua",
+      "script_sha256": "1141e62163fb7ef685309aa6d2e0db9d7ed8da12d5d01c6bba7f03e4073e8ed0",
+      "expected_cases": 130,
+      "output": "playtest\\rebuild_checks_20261203_story_producers",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=130\ncompleted=130\nfailures=0\nframes=1095\n",
+      "summary": {
+        "cases": "130",
+        "completed": "130",
+        "failures": "0",
+        "frames": "1095"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "1141e62163fb7ef685309aa6d2e0db9d7ed8da12d5d01c6bba7f03e4073e8ed0",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 7.836
+    },
+    {
+      "name": "story_gates",
+      "script": "tools/campaign_native_gates.lua",
+      "script_sha256": "242d9890f45ad13c51a77beb48161466b2bdd5aeec4a48eb57e9b39599611a19",
+      "expected_cases": 27,
+      "output": "playtest\\rebuild_checks_20261203_story_gates",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=27\ncompleted=27\nfailures=0\nframes=55\n",
+      "summary": {
+        "cases": "27",
+        "completed": "27",
+        "failures": "0",
+        "frames": "55"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "242d9890f45ad13c51a77beb48161466b2bdd5aeec4a48eb57e9b39599611a19",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 3.016
+    },
+    {
+      "name": "story_offerings",
+      "script": "tools/campaign_offering_capacity.lua",
+      "script_sha256": "ba2cb68c8d5814e2e96b93cae2988c6c8413766340bcef727be2591558b1219b",
+      "expected_cases": 271,
+      "output": "playtest\\rebuild_checks_20261203_story_offerings",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=271\ncompleted=271\nfailures=0\nframes=584\n",
+      "summary": {
+        "cases": "271",
+        "completed": "271",
+        "failures": "0",
+        "frames": "584"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "ba2cb68c8d5814e2e96b93cae2988c6c8413766340bcef727be2591558b1219b",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 8.981
+    },
+    {
+      "name": "story_extended",
+      "script": "tools/ctest_story_extended.lua",
+      "script_sha256": "81138cef702df00eac35ab1db734ef7eda280c0dfffa8d87d6c5bc67b12954c2",
+      "expected_cases": 429,
+      "output": "playtest\\rebuild_checks_20261203_story_extended",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=429\ncompleted=429\nfailures=0\nframes=917\n",
+      "summary": {
+        "cases": "429",
+        "completed": "429",
+        "failures": "0",
+        "frames": "917"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "81138cef702df00eac35ab1db734ef7eda280c0dfffa8d87d6c5bc67b12954c2",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 10.952
+    },
+    {
+      "name": "angel_wrapper",
+      "script": "tools/ctest_angel_wrapper.lua",
+      "script_sha256": "8e7195d2ccdd1ebe405d025d8f22a8b3edb99f9a98aeab4d7e6728f29ae19404",
+      "expected_cases": 22,
+      "output": "playtest\\final_focused_fixed_angel_wrapper",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=22\ncompleted=22\nfailures=0\n",
+      "summary": {
+        "cases": "22",
+        "completed": "22",
+        "failures": "0"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "8e7195d2ccdd1ebe405d025d8f22a8b3edb99f9a98aeab4d7e6728f29ae19404",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 3.163
+    },
+    {
+      "name": "angel_alignment",
+      "script": "tools/ctest_angel_alignment.lua",
+      "script_sha256": "da3f062100182fc4ff5c6dc62139663fbbc2513b77bdc3551981550a3a5d1dd1",
+      "expected_cases": 20,
+      "output": "playtest\\final_focused_fixed_angel_alignment",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=20\ncompleted=20\nfailures=0\n",
+      "summary": {
+        "cases": "20",
+        "completed": "20",
+        "failures": "0"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "da3f062100182fc4ff5c6dc62139663fbbc2513b77bdc3551981550a3a5d1dd1",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 3.015
+    },
+    {
+      "name": "angel_cadence",
+      "script": "tools/cdef_cadence.lua",
+      "script_sha256": "dec5be72722e2a87904617b65c7e8f5ea1e6aee6466cacf37c98817d6093678a",
+      "expected_cases": 4,
+      "output": "playtest\\final_focused_fixed_angel_cadence",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=4\ncompleted=4\nfailures=0\n",
+      "summary": {
+        "cases": "4",
+        "completed": "4",
+        "failures": "0"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "dec5be72722e2a87904617b65c7e8f5ea1e6aee6466cacf37c98817d6093678a",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 3.106
+    },
+    {
+      "name": "angel_cadence_gates",
+      "script": "tools/cdef_cadence_gates.lua",
+      "script_sha256": "2b32f28ac197e07897d8c0c79439641b4bc1d5a5658f1539e62050873e145242",
+      "expected_cases": 4,
+      "output": "playtest\\final_focused_fixed_angel_cadence_gates",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=4\ncompleted=4\nfailures=0\n",
+      "summary": {
+        "cases": "4",
+        "completed": "4",
+        "failures": "0"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "2b32f28ac197e07897d8c0c79439641b4bc1d5a5658f1539e62050873e145242",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 2.799
+    },
+    {
+      "name": "preview_retention",
+      "script": "tools/cdef_retention.lua",
+      "script_sha256": "769ac6cf7dd24a14ec8fd1f6775b754e130977413335325641d798628d3f75bb",
+      "expected_cases": 6,
+      "output": "playtest\\final_focused_fixed_preview_retention",
+      "passed": true,
+      "exit_code": 0,
+      "raw_summary": "cases=6\ncompleted=6\nfailures=0\n",
+      "summary": {
+        "cases": "6",
+        "completed": "6",
+        "failures": "0"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "769ac6cf7dd24a14ec8fd1f6775b754e130977413335325641d798628d3f75bb",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      },
+      "elapsed_seconds": 2.752
+    }
+  ],
+  "note": "Boundary evidence comes from10completed fresh suites in initial all-run; focused evidence comes from5completed fresh suites after restoring missing historical harness edit. No historical passes reused."
+}

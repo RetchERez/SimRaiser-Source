@@ -1,0 +1,326 @@
+{
+  "passed": true,
+  "passed_towns": 6,
+  "expected_towns": 6,
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "method": "Selected-world-town, ActI-cleared eligibility, level16 and skyfocus seeded; then controller-only native Observe entry, planning and normal Angel/hourglass. Continuations preserve actual output states.",
+  "runs": [
+    {
+      "town": 0,
+      "path": "playtest/final_towns_native2_fillmore",
+      "observations": {
+        "town": 0,
+        "entered": true,
+        "initial_population": 2,
+        "initial_cursor_x": 14,
+        "initial_cursor_y": 14,
+        "house_seen": true,
+        "empty_seen": true,
+        "field_seen": true,
+        "growth_seen": true,
+        "max_population": 22,
+        "hourglasses": 8,
+        "jobs_done": 13,
+        "jobs_planned": 13,
+        "final_food": 96,
+        "final_souls": 0,
+        "final_population": 22
+      },
+      "checks": {
+        "process_complete": true,
+        "initialized_entry": true,
+        "empty_house": true,
+        "native_food_structure": true,
+        "native_hourglass": true,
+        "native_admission": true
+      },
+      "passed": true,
+      "source_state_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd"
+    },
+    {
+      "town": 1,
+      "path": "playtest/final_towns_cont_bloodpool_bloodpool",
+      "observations": {
+        "town": 1,
+        "entered": true,
+        "initial_population": 2,
+        "initial_cursor_x": 22,
+        "initial_cursor_y": 11,
+        "house_seen": true,
+        "empty_seen": true,
+        "field_seen": true,
+        "growth_seen": true,
+        "max_population": 6,
+        "hourglasses": 2,
+        "jobs_done": 13,
+        "jobs_planned": 13,
+        "final_food": 192,
+        "final_souls": 4,
+        "final_population": 6
+      },
+      "checks": {
+        "process_complete": true,
+        "initialized_entry": true,
+        "empty_house": true,
+        "native_food_structure": true,
+        "native_hourglass": true,
+        "native_admission": true
+      },
+      "passed": true,
+      "source_state_sha256": "0c2ca2d9c207779c5256d5135b37fb4fb236dab5e82239725d563ecf78a44cba"
+    },
+    {
+      "town": 2,
+      "path": "playtest/final_towns_native3_kasandora",
+      "observations": {
+        "town": 2,
+        "entered": true,
+        "initial_population": 2,
+        "initial_cursor_x": 10,
+        "initial_cursor_y": 22,
+        "house_seen": true,
+        "empty_seen": true,
+        "field_seen": true,
+        "growth_seen": true,
+        "max_population": 6,
+        "hourglasses": 4,
+        "jobs_done": 13,
+        "jobs_planned": 13,
+        "final_food": 96,
+        "final_souls": 0,
+        "final_population": 6
+      },
+      "checks": {
+        "process_complete": true,
+        "initialized_entry": true,
+        "empty_house": true,
+        "native_food_structure": true,
+        "native_hourglass": true,
+        "native_admission": true
+      },
+      "passed": true,
+      "source_state_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd"
+    },
+    {
+      "town": 3,
+      "path": "playtest/final_towns_cont_aitos_aitos",
+      "observations": {
+        "town": 3,
+        "entered": true,
+        "initial_population": 2,
+        "initial_cursor_x": 16,
+        "initial_cursor_y": 23,
+        "house_seen": true,
+        "empty_seen": true,
+        "field_seen": true,
+        "growth_seen": true,
+        "max_population": 6,
+        "hourglasses": 3,
+        "jobs_done": 13,
+        "jobs_planned": 13,
+        "final_food": 192,
+        "final_souls": 1,
+        "final_population": 6
+      },
+      "checks": {
+        "process_complete": true,
+        "initialized_entry": true,
+        "empty_house": true,
+        "native_food_structure": true,
+        "native_hourglass": true,
+        "native_admission": true
+      },
+      "passed": true,
+      "source_state_sha256": "0693f1d41ce70570e7acab74bbf7e733985318e4cff7eb0fa625694928b17dd0"
+    },
+    {
+      "town": 4,
+      "path": "playtest/final_towns_native3_marahna",
+      "observations": {
+        "town": 4,
+        "entered": true,
+        "initial_population": 2,
+        "initial_cursor_x": 18,
+        "initial_cursor_y": 18,
+        "house_seen": true,
+        "empty_seen": true,
+        "field_seen": true,
+        "growth_seen": true,
+        "max_population": 6,
+        "hourglasses": 4,
+        "jobs_done": 13,
+        "jobs_planned": 13,
+        "final_food": 96,
+        "final_souls": 1,
+        "final_population": 6
+      },
+      "checks": {
+        "process_complete": true,
+        "initialized_entry": true,
+        "empty_house": true,
+        "native_food_structure": true,
+        "native_hourglass": true,
+        "native_admission": true
+      },
+      "passed": true,
+      "source_state_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd"
+    },
+    {
+      "town": 5,
+      "path": "playtest/final_towns_northwall_targeted_northwall",
+      "observations": {
+        "town": 5,
+        "entered": true,
+        "initial_population": 2,
+        "initial_cursor_x": 10,
+        "initial_cursor_y": 22,
+        "house_seen": true,
+        "empty_seen": true,
+        "field_seen": true,
+        "growth_seen": true,
+        "max_population": 6,
+        "hourglasses": 2,
+        "jobs_done": 12,
+        "jobs_planned": 12,
+        "final_food": 32,
+        "final_souls": 5,
+        "final_population": 6
+      },
+      "checks": {
+        "process_complete": true,
+        "initialized_entry": true,
+        "empty_house": true,
+        "native_food_structure": true,
+        "native_hourglass": true,
+        "native_admission": true
+      },
+      "passed": true,
+      "source_state_sha256": "f98ce578365f255dfc5eeadc7ec61850126ce40bcc7ef6ce4464a5efa5f3be19",
+      "world_entry_source": "playtest/final_towns_northwall_stats_northwall",
+      "chain_inputs": {
+        "rom": {
+          "path": "candidate_v10recovered\\simraiser_v10recovered.sfc",
+          "sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9"
+        },
+        "state": {
+          "path": "playtest\\final_towns_northwall_stats_northwall\\state.mst",
+          "sha256": "f98ce578365f255dfc5eeadc7ec61850126ce40bcc7ef6ce4464a5efa5f3be19"
+        },
+        "sram": {
+          "path": "playtest\\final_towns_northwall_stats_northwall\\sram.bin",
+          "sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9"
+        }
+      }
+    }
+  ],
+  "red_guard_proof": [
+    {
+      "path": "playtest/final_towns_native2_bloodpool",
+      "initial_population": 0,
+      "house_seen": false,
+      "field_seen": false,
+      "strict_gameplay_pass": false
+    },
+    {
+      "path": "playtest/final_towns_native2_kasandora",
+      "initial_population": 0,
+      "house_seen": false,
+      "field_seen": false,
+      "strict_gameplay_pass": false
+    },
+    {
+      "path": "playtest/final_towns_native2_aitos",
+      "initial_population": 0,
+      "house_seen": false,
+      "field_seen": false,
+      "strict_gameplay_pass": false
+    }
+  ],
+  "northwall_sun_disclosure": {
+    "accepted_lineage": [
+      {
+        "path": "playtest/final_towns_northwall_stats_northwall",
+        "inputs": {
+          "rom": {
+            "path": "candidate_v10recovered\\simraiser_v10recovered.sfc",
+            "sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9"
+          },
+          "state": {
+            "path": "playtest\\rebuild_seed_fight_menu\\state.mst",
+            "sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd"
+          },
+          "sram": {
+            "path": "playtest\\rebuild_seed_native_free\\sram.bin",
+            "sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9"
+          }
+        },
+        "output_state_sha256": "f98ce578365f255dfc5eeadc7ec61850126ce40bcc7ef6ce4464a5efa5f3be19",
+        "output_sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9"
+      },
+      {
+        "path": "playtest/final_towns_northwall_targeted_northwall",
+        "inputs": {
+          "rom": {
+            "path": "candidate_v10recovered\\simraiser_v10recovered.sfc",
+            "sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9"
+          },
+          "state": {
+            "path": "playtest\\final_towns_northwall_stats_northwall\\state.mst",
+            "sha256": "f98ce578365f255dfc5eeadc7ec61850126ce40bcc7ef6ce4464a5efa5f3be19"
+          },
+          "sram": {
+            "path": "playtest\\final_towns_northwall_stats_northwall\\sram.bin",
+            "sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9"
+          }
+        },
+        "output_state_sha256": "c721f0d004d03c9682dcc6644edc3fec614f358b28839cc96c885bd55101f61e",
+        "output_sram_sha256": "c528a7e54eb5c6a3067d7cc4bcb23e7de900845ae6c8d3fc7d93c2da45fae75e"
+      }
+    ],
+    "world_eligibility_stats_once_frame10": {
+      "7E0291_level": 16,
+      "7E001E_master_maxHP": 23,
+      "7E0286_angelHP": 23,
+      "7E0287_angel_maxHP": 23,
+      "7E0282_SP": 320,
+      "7E0284_maxSP": 320
+    },
+    "native_derivation": "Seedrawlevel1/maxHP8/SPmax20. CleanROM03B3D4 incrementslevel;03B3DF-03B3F5 increments00001E and current/maxAngelHP perlevel tocap24. Fifteen levelups implyHP23. SPtable03B432 index15=320 forlevel15\u219216.",
+    "setup_authorization": "Explicit parent approval; one-time eligibility-derived stats before native SIM entry. No ongoing healing or gameplay resource writes.",
+    "actual_controller_Sun_attempts": 2,
+    "observed_SP_drops": [
+      {
+        "frame": "1320",
+        "sp": "290",
+        "picker": "0",
+        "effect": "0",
+        "free": "0"
+      },
+      {
+        "frame": "2910",
+        "sp": "260",
+        "picker": "0",
+        "effect": "0",
+        "free": "0"
+      }
+    ],
+    "picker_completion_evidence": "Bothfirstpost-deduction30-frame samples show picker0; finalrunreturnsfree1 andactualnativefood supportsadmission. Controller nowalso explicitlyrequirespicker0beforedeclaringcastcomplete andcontinuesBiftargetpickerremainsopen.",
+    "native_gameplay_untouched": [
+      "population",
+      "food",
+      "growthcredits",
+      "structures",
+      "terrain",
+      "clock",
+      "CPU"
+    ],
+    "old_SP30_fixture": "tools/rebuild_towns_sun_sp.fixture belongs only to superseded8HP experiment; not used in accepted23HP chain."
+  },
+  "limits": [
+    "Six towns demonstrate initialized nativeObserveentry,controllerempty-house and food placement,actualhourglass admission. EligibilityandNorthwall-derivedstatsareexplicitlysynthetic.",
+    "Not a naturally played six-town campaign. Full native lair, story and ActII chains outside Fillmore remain unverified.",
+    "Northwall8HPcounterexample preserved: realSkullactor01C729posted96E8=4 atframe6016;038214copied90EB4frame6017; nativequakecleared16structuresat6200. InitialautoB6018happenedafterpost. No nativequakeorAIcodechanged.",
+    "Unsealedlairs keep spawningmonsters; strictfunctionaladmissionpassdoesnotclaimindefinitevillageprotection.",
+    "Earlierworldinitialization/Sunpickerharnessfailuresandtoo-shortcreditwaitsremainpreservedandnotaccepted."
+  ]
+}

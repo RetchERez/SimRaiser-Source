@@ -1,0 +1,28 @@
+{
+  "final_natural_1": {
+    "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+    "completed": true,
+    "observed_frames": 18000,
+    "damage_events": 10,
+    "modal_damage_events": 0,
+    "hp_samples": 600,
+    "minimum_sampled_hp": 0,
+    "zero_hp_samples": 24,
+    "ending_sampled_hp": 6,
+    "mean_sampled_hp": 4.453333333333333,
+    "kills": 12
+  },
+  "final_natural_2": {
+    "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+    "completed": true,
+    "observed_frames": 18000,
+    "damage_events": 0,
+    "modal_damage_events": 0,
+    "hp_samples": 600,
+    "minimum_sampled_hp": 6,
+    "zero_hp_samples": 0,
+    "ending_sampled_hp": 8,
+    "mean_sampled_hp": 7.871666666666667,
+    "kills": 1
+  }
+}

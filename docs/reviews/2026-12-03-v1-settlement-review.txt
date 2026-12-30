@@ -1,0 +1,123 @@
+SimRaiser v1.0 settlement review — 2026-12-03
+
+Candidate10 final review — no open blocking defect identified
+Reviewed SHA256:
+d8b58640331fbc82ecdb409658ff29ebebde97aa938f2ba2551bd9bec1188c93
+The input and preview hooks now guard the native borrowed OAM stack before
+deep context saves. The three-byte guard preserves full A/P; the input path
+retains native modal input, while a free-SIM press is deferred until a safe
+NMI. Deferred input merges only while the same free-SIM ownership conditions
+still hold, and is discarded when a native modal/picker takes ownership.
+The original preview call is replayed before the guard. The input trampoline
+uses JML and adds no stack frame. No repair to native $0358/$0359 was added.
+Emitted input and preview code match the reviewed candidate10 ROM exactly.
+
+An independent fresh 36,000-frame controller replay preserved sample base
+$795F, with zero corrupt writes to $0359. Both input and preview were observed
+at actual borrowed-stack entries. The equivalent candidate07 replay first
+corrupted this byte at frame7158. This closes the demonstrated stack-write
+regression. Separate continuous action-entry evidence is recorded below.
+Evidence: playtest/settlement_audio_watch10/sample-base-review.json.
+
+The integration agent's candidate10 run used one emulator process: the disclosed
+initial seed was loaded once, then only controller input and read-only game
+observation drove roads, houses, four native lair seals, Return to Sky Palace
+and Fight Monsters. It reached native ActII gameplay at frame 18836, mode 1/map 2,
+with sample base $795F preserved. Two growth cues were requested and forwarded;
+the subsequent native SPC upload completed. Its report identifies the tested
+ROM as the SHA256 above and confirms no intermediate state reload or data/CPU
+writes. This closes the reproduced growth-to-action-entry release blocker.
+The initial seed retains its previously disclosed assisted ActI provenance;
+this is not a completely unassisted campaign claim.
+Evidence: playtest/settlement_audio_continuous10_adaptive/run.json and
+continuous.json. The separate hardware-NMI harness passed 11/11 cases, using
+real PPU NMIs with explicit diagnostic stack/owner/canary setup and a test-only
+foreground WAI loop. It covers borrowed stack bounds, native modal/picker B,
+deferred one-frame movement and normal-stack behavior; it is not natural play.
+Evidence: playtest/settlement_nmi_hardware10_mainline/hardware.json.
+
+Final-build preview timing used candidate10's exported label JSON. During
+6,000 controller-driven frames, 5,750 unblanked native graphics-finish samples
+were on scanlines 234..261; all 32,201 observed unblanked DMA starts were on
+225..259. Preview stages 1..4 and ownership 0/1 occurred. The graphics marker
+$02:AC23 precedes the native audio/input tail, and the DMA callback records
+the start rather than completion of a transfer; these are bounded observations,
+not a claim that every NMI always completes in VBlank.
+Evidence: playtest/settlement_preview10_review/timing-review.json.
+
+Fresh IPS regression tests passed 8/8. Clean-base patch application reproduces
+candidate10 byte-for-byte; its 2MiB header, 32KiB SRAM declaration and checksum
+are valid. No additional material source defect was found in this follow-up.
+The 236-byte hourglass, 598-byte road graph and 2,527-byte walker blocks are
+byte-identical between candidates07 and10 and match current emitted source.
+The earlier search-budget, selection and route-cancellation evidence therefore
+applies to those unchanged routines. The remaining latency and unverified full
+campaign/ending scope below remain applicable.
+
+Historical release block — resolved in candidate10 as documented above
+Candidate07 and byte-equivalent core candidate08 are NOT release-cleared.
+Native ActII entry after controller-earned settlement exposed a blocking NMI
+stack collision. A read-only replay caught candidate07 frame7158 writing zero
+to native sample-base high byte $0359 from $1F:F49E's PHA (observed PC F49F),
+while S=$0359. The interrupted native compositor temporarily uses S=$057F
+down to $037F for OAM; nested custom NMI save_scratch calls extend below its
+buffer. The changed native sample base $795F->$005F later directs audio data
+over the resident SPC uploader and prevents native action-stage entry.
+Evidence: playtest/settlement_audio_watch07/sample-base-writer.txt and
+playtest/settlement_audio_hang07_inspect2. The required stack-ownership fix and
+fresh growth-to-action-entry verification were completed in candidate10 above.
+
+Initial reviewed candidate07 SHA256:
+7d1722a9f2fb5b74b0f6276cba8c0d0bcc3ce861fb88632b353cc3399fdf6f15
+
+Initial bounded review conclusion — superseded by the integration failure above
+No blocking defect was identified in the reviewed settlement, optional-food,
+arrival, sound-queue, SRAM and expanded-ROM integration. Product files were
+not edited by this reviewer. The findings below were independently reproduced
+and their fixes checked on candidate 07.
+
+Search latency
+The prior P1 repeated-BFS stall is closed. Actual hourglass transactions with
+0/1/16/64/128 disconnected vacant houses executed zero target-path BFS calls.
+At 192 connected road cells, durations were 11/11/14/23/36 PPU frames; at
+864 cells, 31/31/34/43/57 frames. Six busy native person slots plus 128
+connected vacant houses also executed zero target BFS calls, taking 58 frames.
+Residents, vacancies and souls remained unchanged in these waiting cases.
+The former build took approximately 32 seconds for 128 disconnected homes.
+
+Remaining latency is bounded, not eliminated: the artificial dense-layout
+worst cases take about 0.95–0.97 seconds. The unchanged road graph alone
+already took about 31 frames/0.52 seconds on the 864-cell fixture. This is
+not a lag-free or one-frame execution claim.
+Evidence: playtest/settlement_budget07_roads192,
+playtest/settlement_budget07_roads864, playtest/settlement_budget07_busy.
+
+Selection and bridge axes
+After sixteen disconnected candidates, the real hourglass selected connected
+house slot16 with exactly one target BFS. Forked horizontal/vertical bridge
+fixtures rejected an earlier wrong-axis candidate and selected later slot17,
+again with one BFS. Three selection contracts passed. These are native routine
+boundary fixtures, not natural construction or full walking-playthrough proof.
+Evidence: playtest/settlement_selection07/selection.json.
+
+Arrival cancellation
+Fresh candidate-07 native actor tests passed both previously failing cases:
+a road removed behind the walker and a road removed during picker-held arrival.
+Each canceled with the house vacant, population2 and souls8 unchanged, no
+growth-audio request, no protected actor/input writes and intact script canaries.
+Evidence: playtest/settlement_review07_cases.json.
+
+IPS and ROM
+All eight IPS tests passed, including the independently reproduced EOF-sentinel
+split regression. Clean-base IPS application reproduces candidate07 exactly.
+The 2MiB ROM has a matching 2MiB header, 32KiB SRAM declaration, valid checksum
+and checksum complement. Emitted settlement bytes match the reviewed ROM.
+
+Remaining scope
+Synthetic boundary and lifecycle results do not establish a naturally earned
+six-town campaign, every quest/menu sequence, all action-stage/boss victories,
+the final fight/ending, or campaign-wide balance. The food-free policy covers
+the native town-entry level and strict population prerequisites, but the full
+campaign still needs natural play evidence. Native COP event9C is reused after
+successful arrival with explicitly changed timing; queue forwarding is distinct
+from a human listening test. Publication/package contents were not reviewed here.

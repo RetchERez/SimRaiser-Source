@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "method": "Exact match to recorded final binary; SNES checksum and clean-base IPS roundtrip.",
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "rom_sha1": "cb1cea9d6f41a55e1a5eff5cff097ade6cf0203b",
+  "rom_crc32": "C26F4C84",
+  "ips_sha256": "3f314949b781cbe8b1d02f8e605a6e5cf19a6194053093fd63b178a6c314fc61",
+  "sram_bytes": 32768
+}

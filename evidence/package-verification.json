@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "zip_sha256": "a2a678519563d2059a8287abdbefad9ae5f3e3d8c9d2aa14b79f122324111392",
+  "zip_bytes": 5087312,
+  "portable_rom_and_ips_identical": true,
+  "manifest_verified": true,
+  "clean_base_ips_roundtrip": true,
+  "zip_integrity_and_extracted_verified": true,
+  "accepted_town_evidence_folders": [
+    "final_towns_cont_aitos_aitos",
+    "final_towns_cont_bloodpool_bloodpool",
+    "final_towns_native2_aitos",
+    "final_towns_native2_bloodpool",
+    "final_towns_native2_fillmore",
+    "final_towns_native2_kasandora",
+    "final_towns_native3_kasandora",
+    "final_towns_native3_marahna",
+    "final_towns_northwall_stats_northwall",
+    "final_towns_northwall_targeted_northwall",
+    "final_towns_northwall_stats_northwall"
+  ]
+}

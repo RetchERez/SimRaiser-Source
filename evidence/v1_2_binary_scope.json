@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "from_version": "1.1",
+  "to_version": "1.2",
+  "rom_sha256": "d48e734b1d5ad8b54dff7bed7ec08859a358d384a4e04fb0c42b79d194ee337b",
+  "changed_bytes": 3455,
+  "regions": {
+    "SNES checksum": 4,
+    "admission and status": 12,
+    "action help": 73,
+    "Build HUD and retired inline feedback": 1638,
+    "arrival transaction": 142,
+    "counter": 298,
+    "growth gate": 136,
+    "relocated feedback": 1152
+  },
+  "unchanged": "All other bytes, including native action/story code, Angel AI, roads, terrain, native save handling and cap policy."
+}

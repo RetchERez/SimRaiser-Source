@@ -1,0 +1,84 @@
+{
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "state_sha256": "c2c824fb6c747fc09cd9872590880408ac2380b5b1205c2fd7337160d8361633",
+  "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+  "method": "Fresh Mesen controller/explicit native-art and terrain fixtures; housing suppresses monsters only. No historical pass artifacts.",
+  "housing_preparation": {
+    "run": "final_planner_complete_native_credits",
+    "returned_souls": 13,
+    "method": "3600 read-only idle frames; no population, clock, food, souls or HP writes/cheats."
+  },
+  "results": {
+    "controls": {
+      "passed": true,
+      "exit_code": 0,
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "tools/test_planner_polish.py",
+        "final_planner_complete_controls",
+        "candidate_v10recovered\\simraiser_v10recovered.sfc"
+      ]
+    },
+    "compact": {
+      "passed": true,
+      "exit_code": 0,
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "tools/test_compact_hud.py",
+        "final_planner_complete_compact",
+        "candidate_v10recovered\\simraiser_v10recovered.sfc"
+      ]
+    },
+    "preview": {
+      "passed": true,
+      "exit_code": 0,
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "tools/test_preview_tools.py",
+        "final_planner_complete_preview",
+        "candidate_v10recovered\\simraiser_v10recovered.sfc"
+      ]
+    },
+    "housing": {
+      "passed": true,
+      "exit_code": 0,
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "tools/test_housing_growth.py",
+        "final_planner_complete_housing",
+        "candidate_v10recovered\\simraiser_v10recovered.sfc"
+      ]
+    },
+    "feedback": {
+      "passed": true,
+      "exit_code": 0,
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "tools/test_preview_feedback.py",
+        "final_planner_complete_feedback",
+        "candidate_v10recovered\\simraiser_v10recovered.sfc"
+      ]
+    },
+    "roads": {
+      "passed": true,
+      "exit_code": 0,
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "tools/test_roads_controls.py",
+        "final_planner_complete_roads",
+        "candidate_v10recovered\\simraiser_v10recovered.sfc",
+        "playtest\\rebuild_seed_native_free\\state.mst"
+      ]
+    }
+  },
+  "passed": true,
+  "source_report": "final_planner_complete_assertions.json",
+  "source_report_sha256": "f1c2494fa89b4a3906234cc72b72a78c96facca2feb040ce385b93b8be042497",
+  "note": "Aggregate status explicitly derived from all six completed successful suites; source report retained unchanged."
+}

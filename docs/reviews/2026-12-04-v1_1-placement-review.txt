@@ -1,0 +1,25 @@
+SimRaiser v1.1 placement/release review - December 4, 2026
+
+Independent read-only reviewer: /root/v11_placement_review.
+Final ROM SHA-256:
+1251c76669b46dd137d74f0e6ba204846afe8d2273549c66dac6c5211df24068
+
+Initial finding: final feedback could be replaced by preview context, allowing
+a wrong action result to pass. Closed by observing the first feedback write
+before context and comparing the model before/after each rejected action.
+
+Additional discovered runtime case: actual existing bridge tiles E1/E2 still
+used the generic crossing reason. Closed in preview and action paths, with
+all-six bridge cases and a retry on an actually placed bridge.
+
+Reviewed register/DP/DB preservation, native allocation failure meaning,
+preview-mask relocation, code/HUD bounds and injection overlap checks.
+No important production defect remained. Locked bridge action is covered
+in all six towns; a separately forced locked selection auto-reverts to road
+as designed, so it is not claimed as a locked controller-preview case.
+
+Final artifact review checked the exact ROM/IPS hashes, 39 passing staging
+gates, patch+README-only ZIP, media-only ZIP, current test identities and
+testing/bug/player-reply claims. No important issue or unsupported claim was
+found. The local patched-ROM folder must never be copied into the public
+repository; only explicitly staged patch/document/media artifacts publish.

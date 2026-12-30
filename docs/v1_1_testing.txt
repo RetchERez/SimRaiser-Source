@@ -1,0 +1,103 @@
+SIMRAISER v1.1 - TESTING
+By Retch - December 4, 2026
+
+IDENTIFICATION
+Clean unheadered ActRaiser (USA): CRC32 EAC3358D
+Base SHA-1: E8365852CC20178D42C93CD188A7AE9AF45369D7
+Patched ROM CRC32: 5AD8CC26
+Patched ROM SHA-256:
+1251c76669b46dd137d74f0e6ba204846afe8d2273549c66dac6c5211df24068
+
+This is the v1.1 placement-feedback correction to the current public v1.0,
+not a restart from an older build. See BUG_REPORT.txt for reproduced defects.
+
+FRESH MESEN 2.1.1 CHECKS ON THE EXACT v1.1 ROM
+- 15 placement controller cases: 0/127/128 structures for houses, workshops
+  and bridges; bad river anchor, duplicate crossing and land targeting;
+  roads, trees and rocks still work at the structure limit. First action
+  feedback is sampled before HUD normalization. Refusals preserve the model
+  across the actual transaction, not merely the final record count.
+- Four context/recovery checks: valid road selection clears the old error,
+  clearing a vacant home frees a slot, rebuilding uses that slot, and retrying
+  an actually built bridge reports BRIDGE ALREADY BUILT.
+- 120 native bridge transactions across all six towns, all river variants,
+  both bridge tiles, locked technology, wrong alignment, duplicates and
+  protected bridge demolition.
+- Six planner groups: compact/persistent HUD, controls, native-art previews,
+  terrain/footprint reasons, natural connected roads and house admission.
+- Six actual-controller SELECT = BUILD hint and native-menu ownership checks.
+- 574 integrated food-capacity/eligibility/ABI cases.
+- 1,159 native progression contracts, including optional-food quests, road/
+  lair sealing, Act II gates, offerings and extended story conditions.
+- Current aggregate native boundaries/focused tests: 1,921 cases. These include
+  768 road metadata, 120 bridge, 120 lair, 857 story, and 56 Angel/preview
+  contracts. Counts overlap the dedicated suites above; do not add them.
+- 145 NMI input, stack, preview and ownership contracts.
+- 72 demolition/confirmation cases across six towns and boundary record slots.
+- 12 native Act I/II entry and controller checks: movement, sword, jump and
+  pause/resume. These are not twelve fresh complete stage clears.
+- 20 native Save/Continue/extension/legacy/corruption checks, 34 completed
+  Mesen runs, and seven independent semantic payload checks.
+- Existing v1.0 native battery saves cold-Continue and enter Aitos/Northwall
+  on v1.1, preserving progression. Those visits produce new screenshots.
+- Read-only timing: 6,067 preview/native-finish samples and 8,340 DMA samples;
+  no nonblank sample outside VBlank. Preview samples span scanlines 230..261.
+- Independent portable clean-base rebuild matches the release ROM exactly.
+  IPS roundtrip, SNES checksum and patch-only ZIP contents are verified.
+
+MEDIA
+Seven new 256x224 PNG screenshots and a new 10-second 256x224 GIF at 10fps
+come from this exact v1.1 ROM. The Fillmore capture starts through native
+Observe People, draws connected roads, places an empty house, then observes
+a native villager walking into it. Population rises from 2 to 6 without food.
+There are no new gameplay-data/clock/resource/CPU writes during the capture.
+The initial post-Act I seed comes from a previously disclosed assisted clear.
+The GIF is silent; v1.0's separately verified native arrival audio code is
+byte-identical in v1.1. Each retained GIF frame matches its new raw capture.
+
+DIAGNOSTIC DISCLOSURES AND FIXTURE CORRECTIONS
+Capacity/bridge fixtures explicitly supply records, terrain and technology;
+they are not natural town progression. Recovery setup positions the cursor
+and tool for each transaction. Native A performs removal/rebuilding; the
+fixture does not supply a free slot for the rebuilding transaction.
+Save-isolation tests suppress monsters; other synthetic tests set CPU,
+eligibility, story or resource prerequisites. No Lua is required to play.
+
+Initial context tests missed short D-pad/R pulses in a densely populated
+synthetic fixture; preserved failures were replaced with explicit cursor/
+tool setup between separately verified controller transactions. Old immediate-
+admission/mandatory-food fixtures are incompatible with walking settlement;
+an admission run failed identically on v1.0. The current aggregate excludes
+those obsolete expectations and uses current planner/food-policy checks.
+The retention fixture now discovers the installed preview finalizer instead
+of jumping to a stale assembled address. No harness failure is counted as a
+passing gameplay test. Raw local runs retain individual hashes and outputs.
+
+UNCHANGED CAMPAIGN EVIDENCE
+The ROM differs from current released v1.0 in 4,488 bytes confined to custom
+planner/preview/builder/feedback code, masks/finalizer operand and checksum.
+Native story/action code, settlement/sound, saves, roads and Angel AI match
+byte for byte. Earlier v1.0 campaign evidence therefore remains relevant but
+is not relabelled as a fresh complete v1.1 playthrough.
+
+Earlier controller branches verified Fillmore's four lairs and Act II entry,
+Kasandora's food-free 700->708 growth and Tablet, native quest menus/rewards,
+Northwall Act I/Sun/settlement/save, Aitos Act II/Wheel/save, and Death Heim's
+rematches/Tanzra/epilogue/credits/THE END using native resources and earned
+checkpoint retries. Some quest prerequisites were explicitly seeded. Online
+save authors' earlier cheat histories are unknown. Their saves and ROMs are
+not distributed. Historical v1.0 release notes retain their original hashes.
+
+LIMITS
+This is bounded automated emulator coverage, not one uninterrupted human
+six-town playthrough, universal balance, perfect Angel defense, a hardware
+timing proof, or a promise of zero bugs. Native monsters and disasters can
+destroy homes. Existing houses retain their tier until rebuilt. Very dense
+synthetic layouts can briefly pause at growth cycles. The player's original
+save was not supplied; the screenshots alone do not prove their exact cause.
+
+PUBLISHED CONTENT
+The release ZIP contains only README.txt and patch_only/simraiser_v1_1.ips.
+The public repository contains patch, documentation and native media only.
+Commercial ROMs, saves, emulator states/binaries and source stay unpublished;
+the source was private at that time.

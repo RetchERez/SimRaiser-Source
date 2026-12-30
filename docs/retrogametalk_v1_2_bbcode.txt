@@ -1,0 +1,116 @@
+[CENTER][B][SIZE=6]SimRaiser v1.2[/SIZE][/B]
+By Retch
+
+[IMG]https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/simraiser_v1_2_building_10s.gif[/IMG]
+
+[B]Build the town. Let the Angel defend it.[/B][/CENTER]
+
+SimRaiser turns ActRaiser's simulation into a hands-on town-building game. You choose where roads, homes and other structures go while the Angel patrols and fights monsters on its own. The original action stages remain part of the adventure.
+
+[B]New in v1.2[/B]
+
+- Fixed completed towns running out of growth after all four monster lairs were sealed. Peaceful towns can now keep filling suitable homes without needing more monster kills.
+- Added [B]BUILDINGS n/128[/B] to Build Mode so you can see how many building slots are used. The display adjusts neatly at 10 and 100 buildings.
+- Tested all six towns to their configured maximum populations, including walking villagers, the original arrival sound and native Save/Continue.
+- Updated screenshots, the building demonstration and documentation.
+
+The clearer placement messages from v1.1 are included. Blocked ground, unsuitable river crossings, existing bridges and a full building list have separate messages. These warnings concern the selected building spot, not whether you need to fight a boss.
+
+[B]Plan your own roads and neighborhoods[/B]
+
+Place roads, empty houses, native production buildings, unlocked bridges, trees and rocks. Construction is free, with no SP cost. Miracles keep their original SP costs.
+
+Each temple starts with its original surrounding road loop. Extend it with straights, corners, junctions and crossings. Homes sit beside roads, and the town no longer places buildings for you. You choose the layout as more native structures unlock through normal progression.
+
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/screenshots/01_fillmore_temple.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/screenshots/02_connected_road.png[/IMG]
+[I]Start at the temple, then extend its road network your way.[/I][/CENTER]
+
+[B]See what you are placing[/B]
+
+Move a separate cursor one cell at a time. The camera stays with your cursor instead of following the Angel. A green preview means the item can be placed; red means something is blocking it.
+
+Houses need one clear cell. Larger production buildings need all four cells of a 2x2 area clear. Rivers and the temple remain protected. Bridges require the town's normal technology unlock and a suitable crossing position. Move along the river until the preview turns green.
+
+Destroyed building sites can be rebuilt without a separate bulldozing step. Occupied homes require a short hold to clear, helping prevent accidental removal.
+
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/screenshots/03_green_house_preview.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/screenshots/04_new_empty_home.png[/IMG]
+[I]Check the preview, place a home and leave room for its new residents.[/I][/CENTER]
+
+[B]Empty houses become living neighborhoods[/B]
+
+Every new house starts empty. At the hourglass, available villagers walk from the temple along connected roads and move into vacant homes. Population increases when they arrive, accompanied by the original growth sound.
+
+An isolated house stays empty. While monster lairs remain open, the Angel earns growth credits by defeating monsters. Once all four lairs are sealed, peaceful growth can continue without those credits. Connected roads, available housing, population capacity and the town's story conditions still matter.
+
+Food buildings are optional for ordinary growth and progression. They extend population capacity and are needed to reach a town's full population potential. Level-3 homes hold eight residents; existing lower-tier homes need to be cleared and rebuilt to use a newly unlocked tier.
+
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/screenshots/05_settled_home.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/max_population/fillmore.png[/IMG]
+[I]From the first arrivals to a fully populated Fillmore.[/I][/CENTER]
+
+[B]Room to grow[/B]
+
+Houses, production buildings and bridges share [B]128 building slots per town[/B]. Empty houses use a slot too. Roads, trees, rocks and the temple do not use those slots. Clear an unwanted building to free one.
+
+With enough connected level-3 housing, productive food buildings and the town's problems resolved, the configured full population caps are:
+
+- [B]Fillmore:[/B] 922
+- [B]Bloodpool:[/B] 890
+- [B]Kasandora:[/B] 906
+- [B]Aitos:[/B] 754
+- [B]Marahna:[/B] 538
+- [B]Northwall:[/B] 650
+
+These are SimRaiser's caps. Filling all 128 slots does not automatically reach them; the mix of homes, production buildings and bridges matters.
+
+[B]Defend the town and continue the adventure[/B]
+
+The Angel patrols and fights while you build. Monsters and native disasters can still damage your settlement, so its defense is helpful but not perfect.
+
+Monster lairs can be sealed once the town has at least 10 residents and a temple-connected road reaches the lair's area. An occupied house directly beside the lair is not required. The original sealing events and rewards remain in use.
+
+Native miracles, discoveries, offerings, dialogue, story events and action stages remain part of the game. Build your settlements, solve each region's problems and continue the original adventure.
+
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/screenshots/06_aitos_town.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/SimRaiser-Patch/v1.2/media/screenshots/07_northwall_town.png[/IMG]
+[I]Aitos and Northwall at their population caps. All screenshots are native 256x224.[/I][/CENTER]
+
+[B]Controls[/B]
+
+A small [B]SELECT = BUILD[/B] hint appears during free town play.
+
+- [B]SELECT:[/B] Enter or leave Build Mode. The native menu also has a Build command.
+- [B]D-pad:[/B] Move the building cursor.
+- [B]L / R:[/B] Cycle through available tools and structures.
+- [B]A:[/B] Place the previewed item. Hold A to paint roads.
+- [B]B:[/B] Leave Build Mode.
+- [B]Clearing occupied homes:[/B] Choose the clearing tool and briefly hold A to confirm removal.
+
+Native menus, dialogue and action stages retain their normal controls.
+
+[B]Patching and updating[/B]
+
+Apply [B]patch_only/simraiser_v1_2.ips[/B] to your own clean, unheadered [B]ActRaiser (USA)[/B] ROM.
+
+[B]Base ROM CRC32:[/B] EAC3358D
+
+Start with a clean ROM, not an older SimRaiser build. Keep the IPS inside patch_only/ to avoid accidental emulator double patching. No gameplay Lua is required. The patch ZIP contains only the IPS and README.txt.
+
+Existing v1.0/v1.1 battery saves are compatible. Back up your save and use the game's Progress Log/Continue when switching versions. If the ROM filename changes, copy or rename the battery save to match, or use your emulator's save-import option. Do not carry emulator save states between ROM versions.
+
+[B]Testing[/B]
+
+All six towns reached their configured caps in Mesen, with 12 actual family arrivals and 12 native growth sounds per town. Each stayed at its cap through three more hourglasses, then retained its population and building layout after native Save, cold Continue and town reentry.
+
+These were prepared late-game layouts, not six fresh campaigns from population two. The initial layouts were set up for testing; villagers, arrival sounds and growth then ran without ongoing population or resource injections.
+
+Fresh checks also cover building-count transitions, placement limits, bridges, roads, food and progression rules, controls, previews, action-stage entry, Save/Continue and timing. The full test scope and limitations are documented below.
+
+[B]Download SimRaiser v1.2[/B]
+
+[URL=https://github.com/RetchERez/SimRaiser-Patch/releases/tag/v1.2]GitHub release: patch and README[/URL]
+[URL=https://github.com/RetchERez/SimRaiser-Patch/releases/download/v1.2/simraiser_v1_2_media.zip]Download screenshots and the animated GIF[/URL]
+[URL=https://github.com/RetchERez/SimRaiser-Patch/tree/v1.2/media/max_population]View all six towns at maximum population[/URL]
+[URL=https://github.com/RetchERez/SimRaiser-Patch/blob/v1.2/TESTING.txt]Testing notes and coverage[/URL]
+[URL=https://github.com/RetchERez/SimRaiser-Patch/blob/v1.2/BUG_REPORT.txt]v1.2 bug report and fixes[/URL]
+[URL=https://www.romhacking.net/hacks/10525/]Romhacking.net page[/URL]
+
+[USER=1173103]@Addenda[/USER] v1.2 update for the Repo, please. Thanks!

@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "town": "fillmore",
+      "passed": true,
+      "checks": {
+        "completed": true,
+        "native_initial_matches_layout": true,
+        "all_changes_are_real_eight_person_steps": true,
+        "cap_not_exceeded": true,
+        "native_occupied_records_explain_population": true,
+        "guard_home_stays_empty": true,
+        "all_expected_arrival_sounds": true,
+        "three_extra_natural_hourglasses": true,
+        "no_injected_growth_resources": true
+      },
+      "initial": 826,
+      "final": 922,
+      "growth_steps": 12,
+      "records": 123
+    },
+    {
+      "town": "bloodpool",
+      "passed": true,
+      "checks": {
+        "completed": true,
+        "native_initial_matches_layout": true,
+        "all_changes_are_real_eight_person_steps": true,
+        "cap_not_exceeded": true,
+        "native_occupied_records_explain_population": true,
+        "guard_home_stays_empty": true,
+        "all_expected_arrival_sounds": true,
+        "three_extra_natural_hourglasses": true,
+        "no_injected_growth_resources": true
+      },
+      "initial": 794,
+      "final": 890,
+      "growth_steps": 12,
+      "records": 125
+    },
+    {
+      "town": "kasandora",
+      "passed": true,
+      "checks": {
+        "completed": true,
+        "native_initial_matches_layout": true,
+        "all_changes_are_real_eight_person_steps": true,
+        "cap_not_exceeded": true,
+        "native_occupied_records_explain_population": true,
+        "guard_home_stays_empty": true,
+        "all_expected_arrival_sounds": true,
+        "three_extra_natural_hourglasses": true,
+        "no_injected_growth_resources": true
+      },
+      "initial": 810,
+      "final": 906,
+      "growth_steps": 12,
+      "records": 119
+    },
+    {
+      "town": "aitos",
+      "passed": true,
+      "checks": {
+        "completed": true,
+        "native_initial_matches_layout": true,
+        "all_changes_are_real_eight_person_steps": true,
+        "cap_not_exceeded": true,
+        "native_occupied_records_explain_population": true,
+        "guard_home_stays_empty": true,
+        "all_expected_arrival_sounds": true,
+        "three_extra_natural_hourglasses": true,
+        "no_injected_growth_resources": true
+      },
+      "initial": 658,
+      "final": 754,
+      "growth_steps": 12,
+      "records": 98
+    },
+    {
+      "town": "marahna",
+      "passed": true,
+      "checks": {
+        "completed": true,
+        "native_initial_matches_layout": true,
+        "all_changes_are_real_eight_person_steps": true,
+        "cap_not_exceeded": true,
+        "native_occupied_records_explain_population": true,
+        "guard_home_stays_empty": true,
+        "all_expected_arrival_sounds": true,
+        "three_extra_natural_hourglasses": true,
+        "no_injected_growth_resources": true
+      },
+      "initial": 442,
+      "final": 538,
+      "growth_steps": 12,
+      "records": 72
+    },
+    {
+      "town": "northwall",
+      "passed": true,
+      "checks": {
+        "completed": true,
+        "native_initial_matches_layout": true,
+        "all_changes_are_real_eight_person_steps": true,
+        "cap_not_exceeded": true,
+        "native_occupied_records_explain_population": true,
+        "guard_home_stays_empty": true,
+        "all_expected_arrival_sounds": true,
+        "three_extra_natural_hourglasses": true,
+        "no_injected_growth_resources": true
+      },
+      "initial": 554,
+      "final": 650,
+      "growth_steps": 12,
+      "records": 90
+    }
+  ],
+  "method": "Independent regrade of every raw population sample, native records and audio."
+}

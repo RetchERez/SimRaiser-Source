@@ -1,0 +1,21 @@
+Independent review - SimRaiser v1.2 - December 4, 2026
+Reviewer: /root/v12_growth_counter_review
+
+Reviewed growth_access, arrival/queue/status integration, native record
+counter, decimal/register preservation, HUD cleanup, feedback relocation
+and emitter bounds. No production-code finding remained.
+
+P2 test finding: unexpected population changes were logged but not failed,
+and the initial census was not explicitly required to match the layout.
+Closed by source success checks and an independent oracle for all six
+retained runs. The oracle checks the initial census, each +8 step, native
+occupied records, guard vacancy, exact sound/APU counts and cap hold.
+
+Follow-up checked the six maximum-town growth/sound reports, native Save/
+Continue/reentry, restored counters and prepared-layout scope disclosures.
+All matched the testing table. The remaining condition was to actually
+complete ZIP inventory and downloaded-asset verification before publishing
+the documentation's completed-check claim; publication is gated on those.
+
+Final ROM SHA-256:
+d48e734b1d5ad8b54dff7bed7ec08859a358d384a4e04fb0c42b79d194ee337b

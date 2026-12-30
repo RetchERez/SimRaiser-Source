@@ -1,0 +1,35 @@
+SIMRAISER v1.2 - BUG REPORT
+By Retch
+
+CONFIRMED: COMPLETED TOWNS COULD RUN OUT OF GROWTH
+The planner's queue, feedback and arrival paths all required monster-earned
+growth credits. After all four lairs were sealed and remaining credits ran
+out, an otherwise valid home could stay empty indefinitely.
+
+Reproduction on v1.1: actual native completed Aitos, food support 280, no
+story hold, one newly placed connected vacant level-3 home. At zero credits,
+five natural hourglasses produce no arrival. The same test with eight initial
+credits produces one native family, population 264->272.
+
+Fix: a shared read-only gate allows the existing credit rule or a town with
+all four lairs sealed. Queue, status and arrival use the same gate. Arrival
+deducts available credits without underflow. Normal story holds, food/capacity,
+vacancy, road/walker identity and modal input ownership remain required.
+
+Verified outcome: all six prepared late-game layouts reach their configured
+caps via twelve actual families each, with native sound, no ongoing resource
+or population writes, and no overflow during three further hourglasses.
+All six retain the result after native Save/cold Continue/town reentry.
+See TESTING.txt for exact initial populations, setup and limitations.
+
+REQUESTED UI IMPROVEMENT: BUILDING COUNT
+Added BUILDINGS n/128 to the existing two-row Build HUD. The suffix stays
+right-aligned while the whole label moves left at ten and one hundred.
+Placement and clearing across both digit boundaries update correctly;
+full-row redraw removes old characters. Empty houses, production and bridges
+count; roads, trees, rocks and the temple do not use these structure slots.
+The counter restores correctly for every town after native Continue.
+
+No additional game defect was found by the completed regression suite.
+Diagnostic setup/snapshot issues were fixed separately and are disclosed in
+TESTING.txt. Finite coverage is not a guarantee of zero bugs.

@@ -1,0 +1,380 @@
+{
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "method": "Synthetic world-town selection, level and Act eligibility, then native Fight menu/confirmation/load and controller movement, jump, sword, pause/resume. No CPU or in-stage RAM/health changes. These are control smoke tests, not stage/boss clears.",
+  "results": [
+    {
+      "town": 0,
+      "act": 1,
+      "passed": true,
+      "summary": {
+        "town": "0",
+        "act": "1",
+        "frames": "2703",
+        "ready_frame": "2033",
+        "native_loads": "1",
+        "start_x": "80",
+        "right_x": "160",
+        "left_x": "68",
+        "start_y": "520",
+        "minimum_jump_y": "472",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 0,
+      "act": 2,
+      "passed": true,
+      "summary": {
+        "town": "0",
+        "act": "2",
+        "frames": "2696",
+        "ready_frame": "2026",
+        "native_loads": "1",
+        "start_x": "96",
+        "right_x": "176",
+        "left_x": "96",
+        "start_y": "456",
+        "minimum_jump_y": "400",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 1,
+      "act": 1,
+      "passed": true,
+      "summary": {
+        "town": "1",
+        "act": "1",
+        "frames": "2681",
+        "ready_frame": "2011",
+        "native_loads": "1",
+        "start_x": "96",
+        "right_x": "176",
+        "left_x": "96",
+        "start_y": "424",
+        "minimum_jump_y": "376",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 1,
+      "act": 2,
+      "passed": true,
+      "summary": {
+        "town": "1",
+        "act": "2",
+        "frames": "2689",
+        "ready_frame": "2019",
+        "native_loads": "1",
+        "start_x": "80",
+        "right_x": "160",
+        "left_x": "68",
+        "start_y": "456",
+        "minimum_jump_y": "408",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 2,
+      "act": 1,
+      "passed": true,
+      "summary": {
+        "town": "2",
+        "act": "1",
+        "frames": "2727",
+        "ready_frame": "2057",
+        "native_loads": "1",
+        "start_x": "96",
+        "right_x": "176",
+        "left_x": "96",
+        "start_y": "648",
+        "minimum_jump_y": "584",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 2,
+      "act": 2,
+      "passed": true,
+      "summary": {
+        "town": "2",
+        "act": "2",
+        "frames": "2672",
+        "ready_frame": "2002",
+        "native_loads": "1",
+        "start_x": "64",
+        "right_x": "144",
+        "left_x": "64",
+        "start_y": "344",
+        "minimum_jump_y": "296",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 3,
+      "act": 1,
+      "passed": true,
+      "summary": {
+        "town": "3",
+        "act": "1",
+        "frames": "2731",
+        "ready_frame": "2061",
+        "native_loads": "1",
+        "start_x": "80",
+        "right_x": "160",
+        "left_x": "80",
+        "start_y": "616",
+        "minimum_jump_y": "568",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 3,
+      "act": 2,
+      "passed": true,
+      "summary": {
+        "town": "3",
+        "act": "2",
+        "frames": "2791",
+        "ready_frame": "2121",
+        "native_loads": "1",
+        "start_x": "1104",
+        "right_x": "1122",
+        "left_x": "1102",
+        "start_y": "472",
+        "minimum_jump_y": "424",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 4,
+      "act": 2,
+      "passed": true,
+      "summary": {
+        "town": "4",
+        "act": "2",
+        "frames": "2674",
+        "ready_frame": "2004",
+        "native_loads": "1",
+        "start_x": "848",
+        "right_x": "912",
+        "left_x": "832",
+        "start_y": "328",
+        "minimum_jump_y": "312",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 4,
+      "act": 1,
+      "passed": true,
+      "summary": {
+        "town": "4",
+        "act": "1",
+        "frames": "2695",
+        "ready_frame": "2025",
+        "native_loads": "1",
+        "start_x": "80",
+        "right_x": "152",
+        "left_x": "72",
+        "start_y": "456",
+        "minimum_jump_y": "408",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 5,
+      "act": 2,
+      "passed": true,
+      "summary": {
+        "town": "5",
+        "act": "2",
+        "frames": "2676",
+        "ready_frame": "2006",
+        "native_loads": "1",
+        "start_x": "576",
+        "right_x": "656",
+        "left_x": "576",
+        "start_y": "296",
+        "minimum_jump_y": "232",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    },
+    {
+      "town": 5,
+      "act": 1,
+      "passed": true,
+      "summary": {
+        "town": "5",
+        "act": "1",
+        "frames": "2679",
+        "ready_frame": "2009",
+        "native_loads": "1",
+        "start_x": "48",
+        "right_x": "143",
+        "left_x": "93",
+        "start_y": "424",
+        "minimum_jump_y": "408",
+        "jump_entries": "1",
+        "sword_entries": "1",
+        "pause_seen": "true",
+        "resume_seen": "true",
+        "pass": "true"
+      },
+      "manifest": {
+        "method": "Synthetic native routine fixtures; not natural progression, not full campaign",
+        "script_sha256": "b50c0fa9efbecdb55dee2b6c982ecd746d6247f0b800cb7ef2909a2985ac8cd7",
+        "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+        "resume_sha256": "7bbd863f680f8afee3b37f52dcebc71c1c80d5459646cf71cf3e2e4e27dcbdbd",
+        "sram_sha256": "ad7142ab31f486b5ffda147cbc3478049dcbb4bb19dd7c9f163b79ae6a2b14b9",
+        "completed": true,
+        "exit_code": 0
+      }
+    }
+  ],
+  "passed": true,
+  "cases": 12
+}

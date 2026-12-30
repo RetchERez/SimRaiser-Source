@@ -1,0 +1,169 @@
+{
+  "conclusion": "Native Skull actor posts Earthquake at frame6016; native master changes miracle kind Sun3 to Earthquake4 at6017; all16 remaining structures are then removed natively at6200. Controller autoB begins6018 after post, so God-menu selection is excluded as origin.",
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "clean_rom_sha1": "e8365852cc20178d42c93cd188a7ae9af45369d7",
+  "read_only_replay": "recovery\\native_northwall\\origin_trace\\run.json",
+  "decisive_events": [
+    {
+      "frame": "6016",
+      "address": "7F96E8",
+      "old": "00",
+      "new": "04",
+      "cpu_pc": "01C72D",
+      "sp": "01F0",
+      "x": "0B30",
+      "y": "8007",
+      "A": "0004",
+      "stack_next48": "FE C4 C1 B8 7F 06 0A 82 03 01 24 16 81 00 00 02 FF 8A 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 3E 01 01 00 04 00 02 00 02 00 00 00 00",
+      "90EB": "0003",
+      "90E9": "0000",
+      "90F5": "0000",
+      "96E8": "0000",
+      "9215": "0000",
+      "921C": "0000",
+      "96EA": "0000",
+      "96EC": "0000"
+    },
+    {
+      "frame": "6017",
+      "address": "7F90EB",
+      "old": "42",
+      "new": "04",
+      "cpu_pc": "038217",
+      "sp": "01F9",
+      "x": "0BC8",
+      "y": "0AE4",
+      "A": "0004",
+      "stack_next48": "01 24 16 81 00 00 02 FF 8A 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 3E 01 01 00 04 00 02 00 02 00 00 00 00 00 00 00 00 00 02 00 00 00",
+      "90EB": "0003",
+      "90E9": "0000",
+      "90F5": "0000",
+      "96E8": "0004",
+      "9215": "0000",
+      "921C": "0000",
+      "96EA": "0000",
+      "96EC": "0000"
+    },
+    {
+      "frame": "6017",
+      "address": "7F90F5",
+      "old": "70",
+      "new": "01",
+      "cpu_pc": "019852",
+      "sp": "01F4",
+      "x": "0BC8",
+      "y": "0AE4",
+      "A": "0001",
+      "stack_next48": "7F 06 31 82 03 01 24 16 81 00 00 02 FF 8A 05 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 5E 3E 01 01 00 04 00 02 00 02 00 00 00 00 00 00 00 00",
+      "90EB": "0004",
+      "90E9": "0000",
+      "90F5": "0000",
+      "96E8": "0004",
+      "9215": "0000",
+      "921C": "0000",
+      "96EA": "0000",
+      "96EC": "0000"
+    }
+  ],
+  "subsequent_controller_inputs": [
+    {
+      "frame": "6018",
+      "job": "13",
+      "x": "14",
+      "y": "23",
+      "tool": "1",
+      "button": "b"
+    },
+    {
+      "frame": "6071",
+      "job": "13",
+      "x": "14",
+      "y": "23",
+      "tool": "1",
+      "button": "b"
+    },
+    {
+      "frame": "6124",
+      "job": "13",
+      "x": "14",
+      "y": "23",
+      "tool": "1",
+      "button": "b"
+    },
+    {
+      "frame": "6177",
+      "job": "13",
+      "x": "14",
+      "y": "23",
+      "tool": "1",
+      "button": "b"
+    }
+  ],
+  "native_semantics": [
+    "01C726 LDA#0004;01C729 STA7F96E8 in native Skull state7.",
+    "03820F LDA96E8;038214 STA90EB copies the posted kind.",
+    "03B291 CMP#0004; kind>=4 scans whole32x32 map.",
+    "03B308 increments kind;03B309 JSR9F05 queues per-record action.",
+    "03B31D and03B320 run two full9E5A record passes.",
+    "House action5 at03A066 preserves subtype20 only; other houses queue7 at03A075.",
+    "Destroy handler03A44F and sibling03A477 clear flags at03A473/03A494, freeing native records."
+  ],
+  "native_ranges_unchanged": [
+    {
+      "name": "destroy_house",
+      "cpu_address": "03A44F",
+      "bytes": 73,
+      "clean_sha256": "0270d6eb7585a7f42575812dcc0af4bc6fb4bad675b65660be59adb5f125ac24",
+      "candidate_sha256": "0270d6eb7585a7f42575812dcc0af4bc6fb4bad675b65660be59adb5f125ac24",
+      "identical": true
+    },
+    {
+      "name": "apply_structure_damage",
+      "cpu_address": "03B274",
+      "bytes": 177,
+      "clean_sha256": "66d34b05ebec51de4ac22f6c3b162b5874df80139d95cc611bcce738fef50882",
+      "candidate_sha256": "66d34b05ebec51de4ac22f6c3b162b5874df80139d95cc611bcce738fef50882",
+      "identical": true
+    },
+    {
+      "name": "house_quake_policy",
+      "cpu_address": "03A066",
+      "bytes": 25,
+      "clean_sha256": "1c0984a7c888f87374d8775d7dc4355525bec659ec6957d3d5edb774b964539b",
+      "candidate_sha256": "1c0984a7c888f87374d8775d7dc4355525bec659ec6957d3d5edb774b964539b",
+      "identical": true
+    },
+    {
+      "name": "skull_post_quake",
+      "cpu_address": "01C6F0",
+      "bytes": 76,
+      "clean_sha256": "d0d1a4f7ce0e601620b6e0a9c3c681b53e93d211243d754ba6d7ea30d3823484",
+      "candidate_sha256": "d0d1a4f7ce0e601620b6e0a9c3c681b53e93d211243d754ba6d7ea30d3823484",
+      "identical": true
+    },
+    {
+      "name": "master_post_consumption",
+      "cpu_address": "038204",
+      "bytes": 49,
+      "clean_sha256": "fd58bb04c89a155f891ab3bced852f33822e8763c6687555e3e5a2f064d8da27",
+      "candidate_sha256": "fd58bb04c89a155f891ab3bced852f33822e8763c6687555e3e5a2f064d8da27",
+      "identical": true
+    },
+    {
+      "name": "posted_effect_driver",
+      "cpu_address": "019840",
+      "bytes": 51,
+      "clean_sha256": "9d42f079dad053aeb185fe303602eee288392d1f1ad9fdf8d44d863a7638637b",
+      "candidate_sha256": "9d42f079dad053aeb185fe303602eee288392d1f1ad9fdf8d44d863a7638637b",
+      "identical": true
+    }
+  ],
+  "logging_note": "old column is tracked from pre-savestate boot initialization and is stale for first write to a field. Actual prewrite90EB column is captured by emulator read in each callback:3 at both Skull post and master copy. NextPC is reported; actual writer instruction is01C729 or038214. No90EB write preceded6017.",
+  "fix_direction": "No product fix established. Keep native quake semantics. Diagnose guard survival/Skull engagement and separately validate coherent normal-level fixtures. Native8HPcounterexample remains valid evidence; cannot declare8HPinvalid from these traces.",
+  "upstream_reference": {
+    "repository": "https://github.com/DerrickGold/ar-recomp",
+    "commit": "a91e2dd2b4898991331a8dec98222619e2c003da",
+    "retrieved_utc": "2026-12-03T07:20:18.274400+00:00",
+    "role": "Independent native opcode metadata and semantic mapping, corroborated against exact cleanROM bytes and actual emulator trace."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "downloaded_assets_match": {
+    "simraiser_v1_0_release.zip": true,
+    "simraiser_v1_0.sfc": true,
+    "SHA256SUMS.txt": true
+  },
+  "downloaded_zip_integrity": true,
+  "repository": {
+    "isPrivate": true,
+    "url": "https://github.com/RetchERez/SimRaiser"
+  },
+  "release": {
+    "isDraft": false,
+    "tagName": "v1.0",
+    "url": "https://github.com/RetchERez/SimRaiser/releases/tag/v1.0"
+  },
+  "passed": true
+}

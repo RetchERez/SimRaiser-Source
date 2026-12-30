@@ -1,0 +1,337 @@
+{
+  "rom_sha256": "af0d2b76bfbe2bdca187044a457223768ec27c9e6d3c9b94c754ae7f7e958bc9",
+  "status": "Read-only research and fresh baseline RED complete; product policy values and API addresses pending parent implementation.",
+  "native_facts": {
+    "population": "03C07E census sums occupied standing house capacities4/6/8, adds2, subtracts7F9F57+2N. No support clamp.",
+    "9F57": "Population bias/subtraction persisted through native save/load, not native maximum. Current custom admission zeros it.",
+    "support": "7F6B26+2N is separate census support output: normal field32,wheat48,windmill72,workshop72,pen32. Classes2/3 withflag40 contribute0; class4 withflag40 still72. Native bridges also32.",
+    "capacity_warning": "03C037 full-development query is128active records+everyhouse tier3;128bridges also passes. Table03C072 is six growth-report thresholds, not independently proven attainable native maxima.",
+    "native_food_gates": "Unmodified automatic allocation3939B/39456/39511/395BE reads support, but this build disables automatic construction; verify no new caller reactivates them. Native support leavesBF45/BF5B add/sub16 only, no proven direct caller.",
+    "starvation_audit": "No direct ROM writer of9F57 except native save load03A90E; census reads03C103 and save reads03A71E. No direct starvation-to-bias loop found.",
+    "quest_holds": "7F7CEF+2N set/cleared by03E24E/03E25C and owned by story callbacks. Preserve them; do not blanket bypass all holds for optional food."
+  },
+  "towns": [
+    {
+      "town": 0,
+      "name": "Fillmore",
+      "population_events": [
+        {
+          "threshold": 60,
+          "event": 3,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 8,
+          "event": 4,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 110,
+          "event": 5,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 30,
+          "event": 8,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 200,
+          "event": 13,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 1,
+          "event": 24,
+          "comparison": "population > threshold"
+        }
+      ],
+      "story_population_floor": 201,
+      "native_growth_report_threshold": 921,
+      "illustrative_policy_target_not_proven_native_max": 922,
+      "illustrative_food_free_base": 698
+    },
+    {
+      "town": 1,
+      "name": "Bloodpool",
+      "population_events": [
+        {
+          "threshold": 300,
+          "event": 8,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 450,
+          "event": 9,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 35,
+          "event": 5,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 3,
+          "event": 10,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 90,
+          "event": 6,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 1,
+          "event": 24,
+          "comparison": "population > threshold"
+        }
+      ],
+      "story_population_floor": 451,
+      "native_growth_report_threshold": 889,
+      "illustrative_policy_target_not_proven_native_max": 890,
+      "illustrative_food_free_base": 674
+    },
+    {
+      "town": 2,
+      "name": "Kasandora",
+      "population_events": [
+        {
+          "threshold": 5,
+          "event": 2,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 60,
+          "event": 4,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 300,
+          "event": 12,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 700,
+          "event": 9,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 80,
+          "event": 10,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 1,
+          "event": 24,
+          "comparison": "population > threshold"
+        }
+      ],
+      "story_population_floor": 701,
+      "native_growth_report_threshold": 905,
+      "illustrative_policy_target_not_proven_native_max": 906,
+      "illustrative_food_free_base": 706
+    },
+    {
+      "town": 3,
+      "name": "Aitos",
+      "population_events": [
+        {
+          "threshold": 30,
+          "event": 7,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 100,
+          "event": 6,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 150,
+          "event": 8,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 1,
+          "event": 24,
+          "comparison": "population > threshold"
+        }
+      ],
+      "story_population_floor": 151,
+      "native_growth_report_threshold": 753,
+      "illustrative_policy_target_not_proven_native_max": 754,
+      "illustrative_food_free_base": 570
+    },
+    {
+      "town": 4,
+      "name": "Marahna",
+      "population_events": [
+        {
+          "threshold": 120,
+          "event": 2,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 1,
+          "event": 11,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 20,
+          "event": 7,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 60,
+          "event": 3,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 1,
+          "event": 24,
+          "comparison": "population > threshold"
+        }
+      ],
+      "story_population_floor": 121,
+      "native_growth_report_threshold": 533,
+      "illustrative_policy_target_not_proven_native_max": 534,
+      "illustrative_food_free_base": 402
+    },
+    {
+      "town": 5,
+      "name": "Northwall",
+      "population_events": [
+        {
+          "threshold": 20,
+          "event": 4,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 45,
+          "event": 5,
+          "comparison": "population > threshold"
+        },
+        {
+          "threshold": 1,
+          "event": 24,
+          "comparison": "population > threshold"
+        }
+      ],
+      "story_population_floor": 46,
+      "native_growth_report_threshold": 649,
+      "illustrative_policy_target_not_proven_native_max": 650,
+      "illustrative_food_free_base": 490
+    }
+  ],
+  "recommendation": {
+    "formula": "Choose explicit policy target N per town. B=2+8*ceil((max(ceil(3*N/4), maxPopulationStoryThreshold+1)-2)/8), with B<N and room for at least one whole house. EffectiveCap=min(N,B+F).",
+    "F": "Recompute productive support only from active classes2..5 and native flags/subtypes. Exclude bridges/decorations. Preserve6B26 as native support; use separate scratch/API for effective cap.",
+    "first_house": "Do not take75% of CURRENT standing-house potential: that blocks the first4-resident house with no farms. A fixed region policy B allows immediate basic growth.",
+    "reservation": "Admission checks occupied population+reserved settler population+new house size <= EffectiveCap, plus native souls and real story hold.",
+    "legacy": "Recommend grandfather existing occupied residents above new cap, blocking further admissions until capacity permits. Do not silently reduce census population or repurpose9F57.",
+    "max_warning": "If choosing growth-report-threshold+1 as N, call it a design target informed by native reports, not a proven native attainable maximum."
+  },
+  "interfaces": {
+    "capacity": "Pure exported routine: active town7BF9/7BFB, records+native flags input; A=effective resident cap (16-bit), preserveX/Y/DP/DB, documentP. No resident/occupancy/save writes.",
+    "eligibility": "Pure exported routine: A=house size4/6/8; native population/souls/hold plus reserved count input; C=allowed, preserve inputA/X/Y/DP/DB. Animation tests remain separate.",
+    "symbol_map": "Build output should export capacity/eligibility code addresses and transient reserved-count address for fixture tests."
+  },
+  "quest_edges": [
+    {
+      "name": "Bloodpool Wheat/crop",
+      "producer": "population>35 ->event5 ->03EA72..EA96",
+      "result": "Sets9193, grantsitem8, fired5; does not require existing farm."
+    },
+    {
+      "name": "Bloodpool Bread/Teddy",
+      "producer": "population>90 ->event6 ->03EA97..EB06",
+      "result": "Sets7CF1hold; grantsBread item7 independently of farms. NativeBread use01:9CF8..9D6E consumesitem7 andsets918D; callback grantsMagicSkull14 and clears hold."
+    },
+    {
+      "name": "ActII/lairs",
+      "producer": "Lair sealing needs connected roads+population10 in custom access; nativeB692 marks all4lairs;E092 pipeline setsrequest (Kasandora also pyramid flag).",
+      "result": "No direct food-support read in these gates. Population thresholds remain strict > authored values."
+    }
+  ],
+  "minimal_hook_candidates": [
+    {
+      "address": "1FC4A8",
+      "file_offset": "0FC4A8",
+      "expected_current_af0d_bytes": "BF 26 6B 7F 18 69 02 00 C5 08 90 24",
+      "purpose": "Replace custom mandatory-food admission comparison with pure effective-cap check; regenerate assembler preferred"
+    },
+    {
+      "address": "1FC68F",
+      "file_offset": "0FC68F",
+      "expected_current_af0d_bytes": "BF 26 6B 7F 18 69 02 00 C5 08 90 16",
+      "purpose": "Replace matching HUD mandatory-food comparison; same pure policy"
+    },
+    {
+      "address": "03C0FB",
+      "file_offset": "01C0FB",
+      "expected_current_af0d_bytes": "AD 05 7C 18 69 02 00 38 FD 57 9F 9F 1C 02 00 AD 07 7C 9D 26 6B",
+      "purpose": "Native census publishes house sum+2-bias and separate food support; useful post-census recomputation hook; preserve occupied residents and support"
+    },
+    {
+      "address": "0382DB",
+      "file_offset": "0182DB",
+      "expected_current_af0d_bytes": "22 00 C4 1F",
+      "purpose": "Existing only-hourglass custom admission hook; walker agent owns this API"
+    },
+    {
+      "address": "03C113",
+      "file_offset": "01C113",
+      "expected_current_af0d_bytes": "22 00 C8 1F 80 D6",
+      "purpose": "Existing occupied/empty census hook; retain occupancy exclusion"
+    },
+    {
+      "address": "03BFDB",
+      "file_offset": "01BFDB",
+      "expected_current_af0d_bytes": "20 37 C0",
+      "purpose": "Native growth-report full-development query; UI may need policy-specific interpretation, not a native-cap computation"
+    }
+  ],
+  "fresh_red_evidence": {
+    "path": "playtest/optional_food_baseline_red/report.json",
+    "cases": 180,
+    "completed": 180,
+    "failures_expected": 36,
+    "failed_contracts": "18 no-food admission +18 no-food HUD-ready; food-enabled cases and native census controls144pass.",
+    "product_passed": false
+  },
+  "next_contract_matrix": [
+    "Capacity all6towns at food0/normal32/wheat48/wind72/workshop72/pen32; zero flags/inactive/stopped flags; bridges do not boost policy cap.",
+    "Boundary tests pop+reserved+size at cap-1/cap/cap+1 for house4/6/8, souls size-1/size, real hold0/1.",
+    "Per-town zero-food baseline must exceed every native strict population prerequisite; test all original population and road producers.",
+    "No-farm cannot reach policyN; each eligible farm increasescap until saturatedN; removing/destroying farm recalculatescap without inventing eviction.",
+    "Census and resident count remain physical occupied houses; empty and traveling states excluded until arrival.",
+    "Legacy/current valid/corrupt occupancy save blocks, coldContinue and nativeProgressLog preserve residents and pending-transient reset; no save-schema change solely for recomputable cap."
+  ],
+  "accepted_policy": {
+    "CEILINGS": [
+      922,
+      890,
+      906,
+      754,
+      538,
+      650
+    ],
+    "BASELINES": [
+      698,
+      674,
+      706,
+      570,
+      410,
+      490
+    ],
+    "source": "Explicit parent decision; all caps rounded to2mod8. These are new SimRaiser policy ceilings, not measured native attainable maxima."
+  },
+  "implementation": {
+    "path": "src/food_capacity.py",
+    "capacity": "218000",
+    "eligible": "218200",
+    "pure_policy_tests": "playtest/optional_food_policy_green1/report.json",
+    "native_progression_tests": "playtest/optional_food_progression_fixture2/report.json",
+    "pure_policy_cases": 574,
+    "native_progression_cases": 1099
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "old_sha256": "a7a1a05062e54c56912390d119b6e3956c8ff2255006ef2165f709dcd8785a6b",
+  "rom_sha256": "1251c76669b46dd137d74f0e6ba204846afe8d2273549c66dac6c5211df24068",
+  "changed_bytes": 4488,
+  "regions": {
+    "SNES checksum": 4,
+    "preview and old mask space": 2335,
+    "preview finalizer call operand": 1,
+    "planner main": 1051,
+    "structure builder": 371,
+    "HUD feedback": 214,
+    "mask data new location": 512
+  },
+  "unchanged": "All bytes outside the listed planner/preview/builder/HUD/mask regions and checksum, including native story/actions, settlement/sound, saves, roads, and Angel AI."
+}
